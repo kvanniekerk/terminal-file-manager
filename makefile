@@ -11,6 +11,8 @@ all: ${FILES}
 clean:
 	rm -f ${FILES} main
 
+run:
+	./main
 ./build/main.o: src/main.c
 	gcc ${CFLAGS} -o build/main.o -c src/main.c
 
